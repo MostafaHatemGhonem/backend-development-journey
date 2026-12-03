@@ -13,6 +13,7 @@ This folder contains my study notes, deep-dive explanations, and practical break
 - [`01-module-the-software-development-lifecycle/`](./01-module-the-software-development-lifecycle/): Software engineering foundations, SDLC phases, methodologies, requirements gathering, versioning, software testing, documentation, and engineering team roles.
 - [`02-module-introduction to-software-engineering/`](./02-module-introduction%20to-software-engineering/): Web and cloud development fundamentals, front-end vs back-end, HTML/CSS/JavaScript, server-side architecture, teamwork & squads, pair programming, development & deployment tooling (IDEs, CI/CD, containers), software stacks (LAMP, MEAN, MERN, Django/Python), client-server model, cloud architecture, and modern deployment models.
 - [`03-basics-of-programming/`](./03-basics-of-programming/): Core programming fundamentals, language execution models (interpreted vs. compiled, bytecode, JIT compilation), abstraction levels (high-level vs. low-level, SQL query languages, assembly language), code organization & algorithm planning (flowcharts and pseudocode), control flow (branching and looping logic), fundamental programming building blocks (variables, constants, containers, modular functions, OOP), runtime environments, and syntax foundations.
+- [`04-software-archhitecture-design-and-patterns/`](./04-software-archhitecture-design-and-patterns/): Software architecture blueprints, system components & interactions, software design principles, visual modeling (UML diagrams, state transitions), and architectural patterns.
 
 ---
 
@@ -42,7 +43,7 @@ This folder contains my study notes, deep-dive explanations, and practical break
 | **04** | Why Teamwork Matters in Software Engineering: Understanding Teams, Agile Squads, and Pair Programming | [04-teamwork-and-squads-in-software-engineering.md](./02-module-introduction%20to-software-engineering/04-teamwork-and-squads-in-software-engineering.md) | [Read on Hashnode](https://mostafa-hatem-backend.hashnode.dev/why-teamwork-matters-in-software-engineering-understanding-teams-agile-squads-and-pair-programming) |
 | **05** | Pair Programming Explained: How Two Developers Can Build Better Software Together | [05-pair-programming.md](./02-module-introduction%20to-software-engineering/05-pair-programming.md) | [Read on Hashnode](https://mostafa-hatem-backend.hashnode.dev/pair-programming-explained-how-two-developers-can-build-better-software-together) |
 | **06** | From Code to Deployment: Essential Tools Every Application Developer Should Understand | [06-essential-tools-for-application-development-and-deployment.md](./02-module-introduction%20to-software-engineering/06-essential-tools-for-application-development-and-deployment.md) | [Read on Hashnode](https://mostafa-hatem-backend.hashnode.dev/from-code-to-deployment-essential-tools-every-application-developer-should-understand) |
-| **07** | Software Stacks Explained: How Different Technologies Work Together to Build Applications | [07-software-stack.md](./02-module-introduction%20to-software-engineering/07-software-stack.md) | [Read on Hashnode](https://mostafa-hatem-backend.hashnode.dev/software-stacks-explained-how-different-technologies-work-together-to-build-applications) |
+| **07** | Software Stacks Explained: How Different Technologies Work Together to Build Applications | [07-understanding-software-stacks.md](./02-module-introduction%20to-software-engineering/07-understanding-software-stacks.md) | [Read on Hashnode](https://mostafa-hatem-backend.hashnode.dev/software-stacks-explained-how-different-technologies-work-together-to-build-applications) |
 
 ---
 
@@ -55,6 +56,15 @@ This folder contains my study notes, deep-dive explanations, and practical break
 | **03** | Understanding Code Organization Methods: How Flowcharts and Pseudocode Help Developers Write Better Software | [03-understanding-code-organization-methods.md](./03-basics-of-programming/03-understanding-code-organization-methods.md) | [Read on Hashnode](https://mostafa-hatem-backend.hashnode.dev/understanding-code-organization-methods-how-flowcharts-and-pseudocode-help-developers-write-better-software) |
 | **04** | How Programs Make Decisions and Repeat Tasks: Understanding Branching and Looping | [04-branching-and-looping-programming-logic.md.md](./03-basics-of-programming/04-branching-and-looping-programming-logic.md.md) | [Read on Hashnode](https://mostafa-hatem-backend.hashnode.dev/how-programs-make-decisions-and-repeat-tasks-understanding-branching-and-looping) |
 | **05** | Introduction to Programming Concepts: Understanding Variables, Functions, Data Structures, and OOP | [05-introduction-to-programming-concepts.md](./03-basics-of-programming/05-introduction-to-programming-concepts.md) | [Read on Hashnode](https://mostafa-hatem-backend.hashnode.dev/introduction-to-programming-concepts-understanding-variables-functions-data-structures-and-oop) |
+
+---
+
+## 📑 Module 04: Software Architecture, Design, and Patterns
+
+| # | Topic | Note / Markdown File | Hashnode Article |
+| :-: | :--- | :--- | :--- |
+| **01** | Introduction to Software Architecture: Understanding the Blueprint of Software Systems | [01-introduction-to-software-architecture.md](./04-software-archhitecture-design-and-patterns/01-introduction-to-software-architecture.md) | [Read on Hashnode](https://mostafa-hatem-backend.hashnode.dev/introduction-to-software-architecture-understanding-the-blueprint-of-software-systems) |
+| **02** | Software Design and Modeling Explained: How Developers Plan Software Before Writing Code | [02-software-deign-and-modeling.md](./04-software-archhitecture-design-and-patterns/02-software-deign-and-modeling.md) | [Read on Hashnode](https://mostafa-hatem-backend.hashnode.dev/software-design-and-modeling-explained-how-developers-plan-software-before-writing-code) |
 
 ---
 
